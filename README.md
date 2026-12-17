@@ -54,7 +54,7 @@ On macOS/Linux, you can also run `./run_test_suite.sh` from the root directory. 
   - Set `toPrint` to `true` and list comma-separated keys in `whichKeys` to save response values into `TestData` for later tests (`nameToPrint` is the target test case name).
 - **TestData**: Columns `TestCaseName`, `KeyName`, `Value` for passing extracted values between tests.
 - **CostEstimate** (optional): Columns `TimeStamp`, `totalGeminiCallCount`, `totalEstimateCost`, `totalInputTokenCount`, `totalOutputTokenCount`. Updated automatically at the end of a run.
-- **SheetLink**: Input and output price per 1k tokens in `B2` and `C2` if you want to override the defaults in `config.properties`. Sample sheet link -> https://docs.google.com/spreadsheets/d/11YN4u_slowAaTdLVAtBTlA2vrFjXWO0PK5zm_2U39WQ/edit?usp=sharing
+- **SheetLink**: Input and output price per 1k tokens in `B2` and `C2` if you want to override the defaults in `config.properties`. Sample link -> https://docs.google.com/spreadsheets/d/11YN4u_slowAaTdLVAtBTlA2vrFjXWO0PK5zm_2U39WQ/edit?usp=sharing
 
 ## Keeping costs low
 
