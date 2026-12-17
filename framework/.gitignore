@@ -1,0 +1,7 @@
+/target/
+/Reports/
+/test-output/
+/src/main/resources/service-account.json
+.DS_Store
+*.iml
+.idea/
